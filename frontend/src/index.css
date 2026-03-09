@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-darkBg: #0a0a0f;
+  --color-panelBg: #13131a;
+  --color-accent: #6366f1;
+}
+
+body {
+  background-color: var(--color-darkBg);
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, sans-serif;
+}
